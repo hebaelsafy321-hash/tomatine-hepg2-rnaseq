@@ -1,0 +1,17 @@
+name: tomatine-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - sra-tools
+  - fastqc=0.12.1
+  - trimmomatic
+  - kallisto
+  - wget
+  - r-base
+  - r-readr
+  - r-pheatmap
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-clusterprofiler
+  - bioconductor-org.hs.eg.db
